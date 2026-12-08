@@ -30,3 +30,16 @@ DOMAIN-SUFFIX,booking.com
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,tripcdn.com
+DOMAIN,gemini.google.com
+DOMAIN,aistudio.google.com
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,alkalimining-pa.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,waa-pa.clients6.google.com
+DOMAIN,ogs.google.com
+DOMAIN,apis.google.com
+DOMAIN,optimizationguide-pa.googleapis.com
+DOMAIN,www.gstatic.com,
+DOMAIN,lh3.googleusercontent.com
